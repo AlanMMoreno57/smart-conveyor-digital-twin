@@ -1,8 +1,13 @@
 # Smart Conveyor Digital Twin
 
-## 📌 Description
-Industrial digital twin system for an intelligent conveyor belt using artificial intelligence, computer vision, and industrial control simulation.
+## 🚀 Live Demo
 
+👉 [Abrir Smart Conveyor Digital Twin](https://smart-conveyor-digital-twin-h5streeejdbrkhiyz6mauf.streamlit.app/)
+
+## 📌 Description
+
+Industrial digital twin system for an intelligent conveyor belt using artificial intelligence,
+computer vision, and industrial control simulation.
 The system simulates:
 - Conveyor belt movement
 - AI visual inspection
