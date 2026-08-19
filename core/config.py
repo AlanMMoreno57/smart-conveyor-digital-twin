@@ -1,0 +1,3 @@
+BAND_SPEED = 1.5
+AI_MODE = "simulation"
+MAX_PRODUCTS = 20
